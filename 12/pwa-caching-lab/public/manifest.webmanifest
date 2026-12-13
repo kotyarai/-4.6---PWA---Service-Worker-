@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "DevPulse — технический дайджест",
+  "short_name": "DevPulse",
+  "description": "PWA-лаборатория с новостями, советами и автономным режимом.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#172554",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

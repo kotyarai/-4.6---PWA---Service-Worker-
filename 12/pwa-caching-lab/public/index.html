@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172554">
+  <meta name="description" content="DevPulse — технический дайджест и PWA-лаборатория.">
+  <title>DevPulse — технический дайджест</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/icon-192.png">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="DevPulse — главная"><span class="brand-mark">D</span><span>DevPulse</span></a>
+    <div class="top-actions">
+      <span id="network-status" class="status status-online"><span class="dot"></span>Проверка сети…</span>
+      <button id="install-button" class="button button-light" hidden>Установить приложение</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">PWA · OFFLINE · WEB PLATFORM</p>
+        <h1>Технический дайджест</h1>
+        <p class="hero-copy">Новости веб-разработки и короткие советы. Приложение сохраняет оболочку и данные, чтобы оставаться полезным даже без подключения к сети.</p>
+        <div class="hero-actions">
+          <button id="refresh-button" class="button button-primary">↻ Обновить данные</button>
+          <span id="sw-status" class="subtle-status">Service Worker: проверка…</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <span class="hero-card-label">РЕЖИМ РАБОТЫ</span>
+        <strong id="mode-label">Подключение…</strong>
+        <p>Новости: Network-First<br>Советы: Stale-While-Revalidate<br>Статика: Cache-First</p>
+      </div>
+    </section>
+
+    <section class="section-heading">
+      <div><p class="eyebrow">ПОСЛЕДНИЕ ПУБЛИКАЦИИ</p><h2>Новости</h2></div>
+      <span id="news-time" class="data-time">Время ответа: —</span>
+    </section>
+    <section id="news-list" class="news-grid" aria-live="polite">
+      <p class="loading">Загружаем новости…</p>
+    </section>
+
+    <section class="section-heading tips-heading">
+      <div><p class="eyebrow">КОРОТКО И ПОЛЕЗНО</p><h2>Советы разработчику</h2></div>
+      <span id="tips-time" class="data-time">Обновлено: —</span>
+    </section>
+    <section id="tips-list" class="tips-grid" aria-live="polite">
+      <p class="loading">Загружаем советы…</p>
+    </section>
+
+    <section class="lab-note">
+      <div class="lab-icon">⌁</div>
+      <div><strong>Лаборатория кэширования</strong><p>Обновите данные несколько раз, затем включите Offline в DevTools → Network. Новости используют Network-First, советы — Stale-While-Revalidate.</p></div>
+    </section>
+    <footer>DevPulse · Практическая работа №4.6 · PWA caching lab</footer>
+  </main>
+</body>
+</html>
